@@ -1,0 +1,32 @@
+#home {
+    min-height: 75vh;
+    background: linear-gradient(to right, #000000, rgba(170, 170, 170, 0.2)); 
+    color: white;
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#container1 {
+    padding: 20px;
+}
+
+#about {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+#skills {
+    padding: 80px 0;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
